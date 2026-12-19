@@ -1,0 +1,60 @@
+/* Original studio-lit illustrations: a little character, room for the work. */
+.hero.cinematic-hero{background:radial-gradient(ellipse at 14% 22%,#318b7830,transparent 31%),radial-gradient(ellipse at 84% 34%,#398b9630,transparent 34%),radial-gradient(ellipse at 50% 85%,#8673480f,transparent 48%);perspective:1100px}
+.hero.cinematic-hero:before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(ellipse at 50% 35%,transparent 35%,#020a0b50);opacity:.7}
+#particle-scene{opacity:.55}
+.hero-object{perspective:650px}
+.object-art>svg{transform:rotateX(var(--toy-x,0deg)) rotateY(var(--toy-y,0deg));transition:transform .6s cubic-bezier(.2,.8,.2,1),filter .4s;filter:drop-shadow(4px 19px 16px #00100c60)}
+.hero-object[aria-pressed=true] .object-art>svg{filter:drop-shadow(0 15px 25px #48d4bd33)}
+.hero-object:hover .object-art>svg,.hero-object:focus-visible .object-art>svg{filter:drop-shadow(0 20px 22px #52d2be45);transform:rotateX(var(--toy-x,0deg)) rotateY(var(--toy-y,0deg)) translateY(-7px) scale(1.06)}
+.object-art>span{background:linear-gradient(145deg,#23453fe6,#0f2524e6);box-shadow:inset 0 1px 0 #d5fff020,0 7px 15px #0002;border-color:#63978b80;border-radius:16px}
+.chip-eyes{transform-box:fill-box;transform-origin:center;animation:chip-blink 7.5s infinite}
+.hero-object:hover .chip-smile,.hero-object:focus-visible .chip-smile{stroke:#d0fff1;stroke-width:4}
+.hero-object:hover .vision-sun,.hero-object:focus-visible .vision-sun{fill:#ffeac0}
+.data-lights{opacity:.7;transition:opacity .3s}.hero-object:hover .data-lights,.hero-object:focus-visible .data-lights{opacity:1}
+.floating-note{background:linear-gradient(145deg,#d1eee1,#89bfb2);border-color:#d8fff5aa;box-shadow:inset 0 2px 1px #fff7,4px 6px 0 #44796d,0 20px 35px #0003;border-radius:20px}
+.button{transition:transform .3s cubic-bezier(.2,.9,.3,1.4),background .2s,box-shadow .2s}.button:hover{transform:translateY(-3px)}.button:active{transform:translateY(0)}
+.scene-paused .chip-eyes{animation-play-state:paused}
+:root[data-theme=light] .hero.cinematic-hero{background:radial-gradient(ellipse at 15% 25%,#b0e5d870,transparent 35%),radial-gradient(ellipse at 85% 35%,#a8dce655,transparent 36%),radial-gradient(ellipse at 50% 95%,#ffe4b42e,transparent 45%)}
+:root[data-theme=light] .hero.cinematic-hero:before{background:radial-gradient(ellipse at 50% 35%,#fff7,transparent 65%)}
+:root[data-theme=light] #particle-scene{opacity:.42}
+:root[data-theme=light] .object-art>svg{filter:drop-shadow(4px 17px 13px #285e5029)}
+:root[data-theme=light] .hero-object[aria-pressed=true] .object-art>svg{filter:drop-shadow(0 15px 17px #23725c30)}
+:root[data-theme=light] .object-art>span{background:linear-gradient(145deg,#f2fffa,#d9ede6);box-shadow:inset 0 1px 0 #fff,0 5px 10px #2a5c4915}
+@keyframes chip-blink{0%,43%,46%,100%{transform:scaleY(1)}44.5%{transform:scaleY(.08)}}
+@media(max-width:640px){.object-art>svg{filter:drop-shadow(3px 9px 8px #00100c40)}.floating-objects{margin-top:30px;height:137px}.hero-object:hover .object-art>svg{transform:translateY(-3px) scale(1.03)}}
+@media(max-width:370px){.floating-objects{height:125px}}
+@media(prefers-reduced-motion:reduce){.chip-eyes{animation:none}.object-art>svg,.button{transition:none}.hero-object:hover .object-art>svg,.hero-object:focus-visible .object-art>svg,.button:hover{transform:none}}
+/* Character acting and soft stage lighting. */
+.studio-spotlight{position:absolute;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(480px circle at var(--light-x,30%) var(--light-y,30%),#4edbc21a,transparent 75%);transition:opacity .5s}
+.studio-orbs{position:absolute;inset:0;z-index:1;pointer-events:none;overflow:hidden}.studio-orbs i{position:absolute;display:block;border-radius:50%;width:34px;height:34px;background:radial-gradient(circle at 30% 25%,#d4fff1,#53bca7 40%,#155649 85%);box-shadow:inset -3px -5px 6px #00342e5c,0 14px 20px #0002;animation:pearl-float 8s ease-in-out infinite}.studio-orbs i:nth-child(1){left:24%;top:10%;width:21px;height:21px}.studio-orbs i:nth-child(2){right:23%;bottom:14%;animation-delay:-3s;width:14px;height:14px}.studio-orbs i:nth-child(3){left:4%;top:58%;animation-delay:-5s;width:12px;height:12px;opacity:.6}
+.object-agent{width:176px;left:5.5%;top:16%}.object-data{width:169px;right:5%;top:13%}.object-vision{width:161px;right:8%;bottom:22%}
+.object-art{animation:character-float 5.5s ease-in-out infinite}
+.object-data .object-art{animation-duration:6.7s}.object-vision .object-art{animation-duration:6s}
+.chip-gaze{transform:translate(var(--gaze-x,0px),var(--gaze-y,0px));transition:transform .18s ease-out}
+.chip-arm{transform-box:view-box;transform-origin:25px 111px}.arm-right{transform-origin:163px 111px;animation:helper-wave 8s ease-in-out infinite}
+.hero-object:hover .arm-right,.hero-object:focus-visible .arm-right{animation:hello-wave 1.2s ease-in-out infinite}
+.chip-beacon{animation:beacon-breathe 3s ease-in-out infinite}
+.hero-object.is-delighted .object-art>svg{animation:happy-hop .85s cubic-bezier(.2,.8,.3,1);transform-origin:50% 85%}
+.hero-object.is-delighted .chip-eyes{animation:happy-eyes .85s ease-in-out}
+.hero-object.is-delighted .chip-smile{d:path("M78 106Q91 126 105 106");stroke:#c7fff0;stroke-width:4}
+.hero-object:after{content:"";position:absolute;left:13%;top:10%;width:74%;aspect-ratio:1;border:2px solid #9af7db;border-radius:50%;pointer-events:none;opacity:0;transform:scale(.6)}
+.hero-object.is-delighted:after{animation:hello-ring .9s ease-out}
+.scene-status strong{transition:color .3s}.cinematic-hero[data-scene=rag] .studio-spotlight{background:radial-gradient(550px circle at var(--light-x,70%) var(--light-y,25%),#50bfe421,transparent 75%)}.cinematic-hero[data-scene=color] .studio-spotlight{background:radial-gradient(550px circle at var(--light-x,75%) var(--light-y,60%),#f2d69b1c,transparent 75%)}
+.hero .cinematic-title{text-shadow:0 1px 0 #fff6,0 3px 0 #79a59b25,0 14px 36px #001a1730}
+:root[data-theme=light] .hero .cinematic-title{text-shadow:0 1px 0 #fff,0 3px 0 #a1c8bc55,0 14px 35px #276b5414}
+:root[data-theme=light] .studio-spotlight{background:radial-gradient(500px circle at var(--light-x,30%) var(--light-y,30%),#88e0c931,transparent 75%)}
+.scene-paused .chip-arm,.scene-paused .chip-beacon,.scene-paused .studio-orbs i,.scene-paused .is-delighted .object-art>svg,.scene-paused .hero-object.is-delighted:after{animation-play-state:paused}
+@keyframes character-float{0%,100%{transform:translateY(0) rotate(-1deg)}50%{transform:translateY(-20px) rotate(3deg)}}
+@keyframes pearl-float{0%,100%{transform:translateY(0)}50%{transform:translateY(-25px)}}
+@keyframes helper-wave{0%,76%,100%{transform:rotate(0)}82%,92%{transform:rotate(-23deg)}87%,96%{transform:rotate(7deg)}}
+@keyframes hello-wave{0%,100%{transform:rotate(-9deg)}25%,75%{transform:rotate(-38deg)}50%{transform:rotate(8deg)}}
+@keyframes beacon-breathe{0%,100%{opacity:1}50%{opacity:.55}}
+@keyframes happy-hop{0%{transform:scale(1)}18%{transform:translateY(4px) scale(1.12,.86)}48%{transform:translateY(-25px) rotate(-7deg) scale(.94,1.08)}72%{transform:translateY(1px) rotate(3deg) scale(1.06,.95)}100%{transform:scale(1)}}
+@keyframes happy-eyes{0%,100%{transform:scaleY(1)}30%,65%{transform:scaleY(.45)}}
+@keyframes hello-ring{0%{opacity:.6;transform:scale(.7)}100%{opacity:0;transform:scale(1.65)}}
+@media(max-width:1000px) and (min-width:641px){.object-agent{width:132px;left:3%}.object-data{width:132px;right:3%}.object-vision{width:130px;right:4%}}
+@media(max-width:640px){.object-agent,.object-data,.object-vision{left:auto;right:auto;top:auto;bottom:auto;width:88px}.floating-objects{height:147px;gap:22px}.studio-orbs i:nth-child(1){left:8%;top:11%;width:13px;height:13px}.studio-orbs i:nth-child(2){right:5%;bottom:19%}.studio-orbs i:nth-child(3){display:none}.object-art{animation-name:mobile-character-float}.hero .cinematic-title{text-shadow:0 2px 0 #79a59b25,0 8px 24px #001a1725}}
+@media(max-width:370px){.object-agent,.object-data,.object-vision{width:76px}.floating-objects{height:132px;gap:16px}}
+@keyframes mobile-character-float{0%,100%{transform:translateY(0) rotate(-1deg)}50%{transform:translateY(-9px) rotate(3deg)}}
+@media(prefers-reduced-motion:reduce){.studio-orbs i,.chip-arm,.chip-beacon,.hero-object.is-delighted .object-art>svg,.hero-object.is-delighted .chip-eyes,.hero-object.is-delighted:after{animation:none!important}.chip-gaze{transform:none;transition:none}.studio-spotlight{display:none}}
+.scene-paused .hero-object:hover .arm-right,.scene-paused .hero-object:focus-visible .arm-right{animation-play-state:paused}

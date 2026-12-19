@@ -1,0 +1,19 @@
+.suhani-portrait{position:relative;isolation:isolate;pointer-events:none;perspective:800px}
+.suhani-portrait:before{content:"";position:absolute;inset:15% -5% 0;border-radius:50%;background:radial-gradient(ellipse,#71d7bf22,transparent 67%);z-index:-1}
+.suhani-portrait .portrait-wave{display:block;width:100%;height:auto;transform:translate(var(--portrait-x,0px),var(--portrait-y,0px)) rotate(var(--portrait-angle,0deg));transform-origin:50% 90%;transition:transform .45s ease-out;filter:drop-shadow(0 12px 15px #001c1733);user-select:none}
+.portrait-hero{position:absolute;left:6%;bottom:15%;width:174px;z-index:4}.cinematic-hero .floating-note{display:none}
+.portrait-about{width:170px;margin:0 auto 28px}.portrait-contact{position:absolute;right:65px;top:105px;width:190px}.contact-section .contact-orbit{display:none}
+:root[data-theme=light] .suhani-portrait .portrait-wave{filter:drop-shadow(0 10px 12px #285c4920)}
+@media(max-width:1100px) and (min-width:641px){.portrait-hero{width:130px;left:4%;bottom:21%}.portrait-contact{right:22px;width:150px;top:160px}}
+@media(max-width:850px){.portrait-contact{position:relative;top:auto;right:auto;width:145px;margin:15px 0 25px auto}}
+@media(max-width:640px){.portrait-hero{position:relative;left:auto;bottom:auto;width:125px;margin:20px auto 26px}.portrait-about{width:145px}.portrait-contact{width:125px;margin:0 0 25px auto}}
+@media(prefers-reduced-motion:reduce){.suhani-portrait .portrait-wave{transition:none;transform:none!important}}
+/* Chest-up character enclosed in a softly lit glass bubble. */
+.suhani-portrait{aspect-ratio:1;border-radius:50%;overflow:hidden;border:1px solid #9be6d47d;background:radial-gradient(circle at 26% 18%,#b6f6e331,transparent 48%),linear-gradient(145deg,#284f48,#102d2b);box-shadow:inset 0 1px 2px #effffb70,inset 0 -12px 24px #001b1729,0 12px 28px #001d1729}
+.suhani-portrait:before{inset:0;border-radius:50%;background:radial-gradient(ellipse at 50% 85%,#75d8c34a,transparent 75%);z-index:0}
+.suhani-portrait:after{content:"";position:absolute;inset:4px;border-radius:50%;pointer-events:none;background:radial-gradient(ellipse at 28% 9%,#fff5,transparent 23%);box-shadow:inset 0 0 0 1px #e2fff71a;z-index:2}
+.suhani-portrait .portrait-wave{position:relative;z-index:1;width:100%;height:100%;object-fit:cover;object-position:center;filter:none;transform-origin:center}
+:root[data-theme=light] .suhani-portrait{background:radial-gradient(circle at 26% 18%,#fff,transparent 45%),linear-gradient(145deg,#ddf7ee,#aad8cc);border-color:#75bca99c;box-shadow:inset 0 1px 2px #fff,inset 0 -10px 22px #5c9a811a,0 12px 28px #285b4920}
+:root[data-theme=light] .suhani-portrait .portrait-wave{filter:none}
+
+.suhani-portrait .portrait-wave{display:block;background-image:url('assets/suhani-pixar-gestures.png');background-size:200% 200%;background-position:100% 100%;background-repeat:no-repeat}
